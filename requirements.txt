@@ -18,7 +18,7 @@ django==6.0.2
     #   dj-database-url
 filelock==3.21.2
     # via virtualenv
-gunicorn==25.1.0
+gunicorn==25.2.0
     # via -r requirements.in
 identify==2.6.16
     # via pre-commit
