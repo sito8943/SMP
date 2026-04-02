@@ -14,4 +14,4 @@ whitenoise==6.11.0
 mypy==1.19.1
 pre_commit==4.5.1
 pytest==9.0.2
-ruff==0.15.1
+ruff==0.15.9
