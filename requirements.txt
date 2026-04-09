@@ -50,7 +50,7 @@ psycopg-binary==3.3.3
     # via -r requirements.in
 pygments==2.19.2
     # via pytest
-pytest==9.0.2
+pytest==9.0.3
     # via -r requirements.in
 pyyaml==6.0.3
     # via pre-commit
