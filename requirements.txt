@@ -54,7 +54,7 @@ pytest==9.0.2
     # via -r requirements.in
 pyyaml==6.0.3
     # via pre-commit
-ruff==0.15.1
+ruff==0.15.12
     # via -r requirements.in
 sqlparse==0.5.5
     # via django
