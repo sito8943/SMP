@@ -6,6 +6,8 @@
 #
 asgiref==3.11.1
     # via django
+ast-serialize==0.3.0
+    # via mypy
 cfgv==3.5.0
     # via pre-commit
 distlib==0.4.0
@@ -24,9 +26,9 @@ identify==2.6.16
     # via pre-commit
 iniconfig==2.3.0
     # via pytest
-librt==0.8.1
+librt==0.11.0
     # via mypy
-mypy==1.19.1
+mypy==2.1.0
     # via -r requirements.in
 mypy-extensions==1.1.0
     # via mypy
